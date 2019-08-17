@@ -11,7 +11,7 @@ function ratio(num, denom) {
 Assign to identifier:
 ```
 const percentage = function(num, denom) {
-    return = ratio(num, denom) * 100;
+    return ratio(num, denom) * 100;
 };
 ```
 
